@@ -1,6 +1,6 @@
-# Dectect-Humidity-and-Temperture
+# Dectect-Humidity-and-Temperature
 About :
-Automatic Detect-Humidity-and-Tempertaure with LCD display 
+Automatic Detect-Humidity-and-Temperature with LCD display 
 Component:
 Arduino UNO
 DHT11 sensor
